@@ -1,0 +1,45 @@
+\title{
+Exam: mathematical and numerical methods, a.a:2023-24
+}
+
+February 16, 2024
+
+\section*{1 Exercise 1}
+
+Implement the following:
+
+1. Using the inverse transform method, write your own code to sample $10^{5}$ values of a random variable distributed according to $p(x)=a e^{-a x}$ with $a=0.6$.
+
+2. Plot the histogram of the values you have just sampled and overplot the $p(x)$ distribution (to verify that your code is correctly working).
+
+3. Consider the integral
+
+$$
+\begin{equation*}
+I=\int_{0}^{\pi} d x \frac{1}{x^{2}+\cos ^{2}(x)} \tag{1}
+\end{equation*}
+$$
+
+Plot the integrand. Overplot the function $e^{-a x}$.
+
+4. Use importance sampling with weight $w(x)=e^{-a x}$ to solve the integral $I=\int_{0}^{\pi} d x \frac{1}{x^{2}+\cos ^{2}(x)}$. Take a sample with size $N=10^{5}$.
+
+5. Now solve the same integral using Simpson's integration and check that the two results are consistent.
+
+\section*{2 Exercise 2}
+
+Three point particles, A,B,C, are initially positioned in the vertices of an equilateral triangle with side length $l=3$ [hence you can assign initial coordinates $A=(0,0), B=(3,0)$, $\left.C=\left(1.5, \frac{3 \sqrt{3}}{2}\right)\right]$.
+
+From this configuration, the particles start moving in such a way that, at each instant in time:
+- the velocity of particle $A$ points towards particle $B$,
+- the velocity of particle $B$ points towards particle $C$,
+- the velocity of particle $C$ points towards particle $A$,
+- the modulus of each velocity stays always constant and equal to $v=2$.
+
+Complete the following assignments.
+
+1. Write a function that computes the velocity components $v_{x}$ and $v_{y}$, for any given particle at any given time, (hint: remember that the velocity always points from one particle to another and has constant magnitude, so you can use some simple trigonometry to project the velocity along the axes, starting from the coordinates of the two particles in input).
+
+2. Integrate the equation of motion of the three-particle system, with initial time $t_{0}=0$ and final time $t_{1}=1$; take a step $\Delta t=0.01$.
+
+3. Make a plot of the three resulting trajectories (you should see that they look like spiral arcs, meeting at $t_{1}=1$, in the baricenter of the triangle).
